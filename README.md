@@ -1,6 +1,6 @@
-# Portfolio Page Overview
+# portfolio_agent
 
-[Open the GitHub Pages demo](https://lucasmaher-hash.github.io/Portfolio-page-overview/).
+[Open the GitHub Pages demo](https://lucasmaher-hash.github.io/portfolio_agent/).
 
 Five linked static pages: Agentic Workflow Overview, Struktur & Text, UI-Elemente, Wireframes and Bildgenerierung. This is a design-course prototype, not a production agent pipeline or a published portfolio case study. The public demo omits private Hermes chat links, local live status and local-only PNG export.
 
